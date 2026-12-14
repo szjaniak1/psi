@@ -7,7 +7,7 @@ Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu 
 
 ## 2. Opis zaimplementowanego algorytmu
 
-Zaimplementowany w pliku `main.cpp` algorytm rozwiązuje problem dla $n$ zadań (`NO_JOBS`) o bazowych czasach trwania $t = [t_0, t_1, \dots, t_{n-1}]$ (`job_times`) oraz $m$ procesorów (`NO_PROC`) o współczynnikach czasu wykonania $c = [c_0, c_1, \dots, c_{m-1}]$ (`proc_coef`).
+Zaimplementowany w pliku [`main.cpp`](https://github.com/szjaniak1/psi/blob/main/prob2/main.cpp) algorytm rozwiązuje problem dla $n$ zadań (`NO_JOBS`) o bazowych czasach trwania $t = [t_0, t_1, \dots, t_{n-1}]$ (`job_times`) oraz $m$ procesorów (`NO_PROC`) o współczynnikach czasu wykonania $c = [c_0, c_1, \dots, c_{m-1}]$ (`proc_coef`).
 
 ### 2.1. Reprezentacja osobnika
 Osobnik (rozwiązanie kandydujące) jest reprezentowany za pomocą wektora `std::vector<uint32_t>` o długości $n$, gdzie $i$-ty element $p_i \in \{0, \dots, m-1\}$ określa indeks procesora przypisanego do $i$-tego zadania.
@@ -36,7 +36,7 @@ Dla każdego zestawu testowego algorytm wykonuje **$X$ niezależnych uruchomień
 
 ## 3. Zestawy danych testowych
 
-W katalogu `data/` znajduje się 11 zestawów testowych o zróżnicowanej liczbie zadań, liczbie procesorów oraz rozkładzie współczynników i czasów wykonania. Format każdego pliku wejściowego to:
+W katalogu [`data/`](https://github.com/szjaniak1/psi/tree/main/prob2/data) znajduje się 11 zestawów testowych o zróżnicowanej liczbie zadań, liczbie procesorów oraz rozkładzie współczynników i czasów wykonania. Format każdego pliku wejściowego to:
 ```
 n m X
 c_0 c_1 ... c_{m-1}
@@ -45,17 +45,17 @@ t_0 t_1 ... t_{n-1}
 
 | Plik testowy | Liczba zadań ($n$) | Liczba procesorów ($m$) | Liczba restartów ($X$) | Zakres współczynników $[c_{\min}, c_{\max}]$ | Suma czasów zadań $\sum t_i$ | Optimum dokładne |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `data/1.in` | 20 | 5 | 10 | $[0{,}8000,\; 1{,}5000]$ | 245.10 | 196.08 |
-| `data/2.in` | 10 | 3 | 5 | $[0{,}5375,\; 1{,}4591]$ | 82.53 | 44.36 |
-| `data/3.in` | 50 | 8 | 10 | $[0{,}6123,\; 2{,}1379]$ | 1251.06 | 766.02 |
-| `data/4.in` | 30 | 50 | 10 | $[0{,}4299,\; 2{,}9936]$ | 671.25 | 288.57 |
-| `data/5.in` | 500 | 10 | 5 | $[0{,}6065,\; 1{,}4748]$ | 25382.73 | 15394.63 |
-| `data/6.in` | 2000 | 50 | 3 | $[0{,}5067,\; 2{,}9848]$ | 102065.70 | 51716.69 |
-| `data/7.in` | 5000 | 100 | 2 | $[0{,}5037,\; 2{,}9924]$ | 251503.49 | 126682.31 |
-| `data/8.in` | 10000 | 4 | 2 | $[1{,}1206,\; 1{,}4047]$ | 253431.67 | 283995.53 |
-| `data/9.in` | 100 | 20 | 5 | $[0{,}9533,\; 1{,}0423]$ | 2005.51 | 1911.85 |
-| `data/10.in` | 200 | 15 | 5 | $[0{,}6625,\; 4{,}6516]$ | 102662.63 | 68013.99 |
-| `data/11.in` | 25 | 1 | 3 | $[1{,}3500,\; 1{,}3500]$ | 741.58 | 1001.13 |
+| [`data/1.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/1.in) | 20 | 5 | 10 | $[0{,}8000,\; 1{,}5000]$ | 245.10 | 196.08 |
+| [`data/2.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/2.in) | 10 | 3 | 5 | $[0{,}5375,\; 1{,}4591]$ | 82.53 | 44.36 |
+| [`data/3.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/3.in) | 50 | 8 | 10 | $[0{,}6123,\; 2{,}1379]$ | 1251.06 | 766.02 |
+| [`data/4.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/4.in) | 30 | 50 | 10 | $[0{,}4299,\; 2{,}9936]$ | 671.25 | 288.57 |
+| [`data/5.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/5.in) | 500 | 10 | 5 | $[0{,}6065,\; 1{,}4748]$ | 25382.73 | 15394.63 |
+| [`data/6.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/6.in) | 2000 | 50 | 3 | $[0{,}5067,\; 2{,}9848]$ | 102065.70 | 51716.69 |
+| [`data/7.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/7.in) | 5000 | 100 | 2 | $[0{,}5037,\; 2{,}9924]$ | 251503.49 | 126682.31 |
+| [`data/8.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/8.in) | 10000 | 4 | 2 | $[1{,}1206,\; 1{,}4047]$ | 253431.67 | 283995.53 |
+| [`data/9.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/9.in) | 100 | 20 | 5 | $[0{,}9533,\; 1{,}0423]$ | 2005.51 | 1911.85 |
+| [`data/10.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/10.in) | 200 | 15 | 5 | $[0{,}6625,\; 4{,}6516]$ | 102662.63 | 68013.99 |
+| [`data/11.in`](https://github.com/szjaniak1/psi/blob/main/prob2/data/11.in) | 25 | 1 | 3 | $[1{,}3500,\; 1{,}3500]$ | 741.58 | 1001.13 |
 
 Charakterystyka zbiorów:
 

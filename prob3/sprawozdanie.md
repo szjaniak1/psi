@@ -7,7 +7,7 @@ Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu 
 
 ## 2. Opis zaimplementowanego algorytmu
 
-Zaimplementowany w pliku `main.cpp` algorytm rozwiązuje problem dla pełnego grafu nieskierowanego o $n$ wierzchołkach (`NO_CITIES`) i symetrycznej macierzy odległości `distances[a][b]` (statyczna tablica `2005 x 2005`).
+Zaimplementowany w pliku [`main.cpp`](https://github.com/szjaniak1/psi/blob/main/prob3/main.cpp) algorytm rozwiązuje problem dla pełnego grafu nieskierowanego o $n$ wierzchołkach (`NO_CITIES`) i symetrycznej macierzy odległości `distances[a][b]` (statyczna tablica `2005 x 2005`).
 
 ### 2.1. Reprezentacja osobnika
 Osobnik (rozwiązanie kandydujące) jest reprezentowany jako permutacja indeksów miast w postaci wektora `std::vector<uint32_t>` o długości $n$, gdzie kolejne elementy $[c_0, c_1, \dots, c_{n-1}]$ określają kolejność odwiedzania miast.
@@ -37,7 +37,7 @@ Dla każdego zestawu testowego algorytm wykonuje **$X$ niezależnych uruchomień
 
 ## 3. Zestawy danych testowych
 
-W katalogu `data/` znajduje się 5 zestawów testowych o rosnącej liczbie miast i zróżnicowanej geometrii. Format każdego pliku wejściowego to:
+W katalogu [`data/`](https://github.com/szjaniak1/psi/tree/main/prob3/data) znajduje się 5 zestawów testowych o rosnącej liczbie miast i zróżnicowanej geometrii. Format każdego pliku wejściowego to:
 ```
 n X
 a_0 b_0 d_0
@@ -47,11 +47,11 @@ gdzie podawane są wszystkie $\frac{n(n-1)}{2}$ par miast wraz z odległościami
 
 | Plik testowy | Liczba miast ($n$) | Liczba krawędzi | Liczba restartów ($X$) | Liczba iteracji ($T = 10^6 \cdot n$) | Zakres odległości $[d_{\min}, d_{\max}]$ | Optimum dokładne |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `data/1.in` | 5 | 10 | 5 | $5 \times 10^6$ | $[2{,}62,\; 17{,}00]$ | 22.11 |
-| `data/2.in` | 10 | 45 | 5 | $10 \times 10^6$ | $[2{,}00,\; 18{,}00]$ | 18.00 |
-| `data/3.in` | 15 | 105 | 5 | $15 \times 10^6$ | $[4{,}16,\; 19{,}89]$ | 58.21 |
-| `data/4.in` | 30 | 435 | 3 | $30 \times 10^6$ | $[4{,}84,\; 104{,}48]$ | — |
-| `data/5.in` | 50 | 1225 | 2 | $50 \times 10^6$ | $[1{,}03,\; 99{,}99]$ | — |
+| [`data/1.in`](https://github.com/szjaniak1/psi/blob/main/prob3/data/1.in) | 5 | 10 | 5 | $5 \times 10^6$ | $[2{,}62,\; 17{,}00]$ | 22.11 |
+| [`data/2.in`](https://github.com/szjaniak1/psi/blob/main/prob3/data/2.in) | 10 | 45 | 5 | $10 \times 10^6$ | $[2{,}00,\; 18{,}00]$ | 18.00 |
+| [`data/3.in`](https://github.com/szjaniak1/psi/blob/main/prob3/data/3.in) | 15 | 105 | 5 | $15 \times 10^6$ | $[4{,}16,\; 19{,}89]$ | 58.21 |
+| [`data/4.in`](https://github.com/szjaniak1/psi/blob/main/prob3/data/4.in) | 30 | 435 | 3 | $30 \times 10^6$ | $[4{,}84,\; 104{,}48]$ | — |
+| [`data/5.in`](https://github.com/szjaniak1/psi/blob/main/prob3/data/5.in) | 50 | 1225 | 2 | $50 \times 10^6$ | $[1{,}03,\; 99{,}99]$ | — |
 
 Charakterystyka zbiorów:
 

@@ -7,10 +7,11 @@ Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu 
 
 ## 2. Opis zaimplementowanego algorytmu
 
-Zaimplementowany w pliku `main.cpp` algorytm rozwiązuje problem dla zbioru $n$ elementów o wagach $w = [w_0, w_1, \dots, w_{n-1}]$ oraz dopuszczalnej wagi maksymalnej `MAX_WEIGHT`.
+Zaimplementowany w pliku [`main.cpp`](https://github.com/szjaniak1/psi/blob/main/prob1/main.cpp) algorytm rozwiązuje problem dla zbioru $n$ elementów o wagach $w = [w_0, w_1, \dots, w_{n-1}]$ oraz dopuszczalnej wagi maksymalnej `MAX_WEIGHT`.
 
 ### 2.1. Reprezentacja osobnika
 Osobnik (rozwiązanie kandydujące) jest reprezentowany binarnie za pomocą struktury `std::bitset<10000>`, gdzie $i$-ty bit ($i \in \{0, \dots, n-1\}$) określa przynależność elementu do wybranego podzbioru:
+
 - `1` – element $i$-ty znajduje się w podzbiorze,
 - `0` – element $i$-ty nie znajduje się w podzbiorze.
 
@@ -36,7 +37,7 @@ Dla każdego zestawu testowego algorytm wykonuje **$X$ niezależnych uruchomień
 
 ## 3. Zestawy danych testowych
 
-W katalogu `data/` znajduje się 5 zestawów testowych o rosnącej złożoności i różnej charakterystyce rozkładu wag. Format każdego pliku wejściowego to:
+W katalogu [`data/`](https://github.com/szjaniak1/psi/tree/main/prob1/data) znajduje się 5 zestawów testowych o rosnącej złożoności i różnej charakterystyce rozkładu wag. Format każdego pliku wejściowego to:
 ```
 n X T MAX_WEIGHT
 w_0 w_1 ... w_{n-1}
@@ -44,13 +45,14 @@ w_0 w_1 ... w_{n-1}
 
 | Plik testowy | Liczba elementów ($n$) | Liczba restartów ($X$) | Liczba iteracji ($T$) | Limit wagi (`MAX_WEIGHT`) | Suma wszystkich wag | Optimum dokładne ($\le W_{\max}$) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `data/1.in` | 5 | 10 | 20 | 20.00 | 31.31 | 18.76 |
-| `data/2_exact_fit.in` | 10 | 50 | 100 | 50.00 | 81.00 | 50.00 |
-| `data/3_medium.in` | 25 | 100 | 500 | 100.00 | 232.46 | 100.00 |
-| `data/4_heavy_and_light.in` | 15 | 80 | 300 | 45.00 | 239.90 | 45.00 |
-| `data/5_large.in` | 50 | 200 | 1500 | 250.00 | 652.10 | 250.00 |
+| [`data/1.in`](https://github.com/szjaniak1/psi/blob/main/prob1/data/1.in) | 5 | 10 | 20 | 20.00 | 31.31 | 18.76 |
+| [`data/2_exact_fit.in`](https://github.com/szjaniak1/psi/blob/main/prob1/data/2_exact_fit.in) | 10 | 50 | 100 | 50.00 | 81.00 | 50.00 |
+| [`data/3_medium.in`](https://github.com/szjaniak1/psi/blob/main/prob1/data/3_medium.in) | 25 | 100 | 500 | 100.00 | 232.46 | 100.00 |
+| [`data/4_heavy_and_light.in`](https://github.com/szjaniak1/psi/blob/main/prob1/data/4_heavy_and_light.in) | 15 | 80 | 300 | 45.00 | 239.90 | 45.00 |
+| [`data/5_large.in`](https://github.com/szjaniak1/psi/blob/main/prob1/data/5_large.in) | 50 | 200 | 1500 | 250.00 | 652.10 | 250.00 |
 
 Charakterystyka zbiorów:
+
 - **`1.in`** – bardzo mały zbiór testowy ($2^5 = 32$ podzbiory), w którym nie istnieje podzbiór dający dokładnie 20.00 (najlepszy możliwy wynik to $3.22 + 15.22 + 0.32 = 18.76$).
 - **`2_exact_fit.in`** – mały zbiór (10 elementów), zaprojektowany tak, aby możliwe było idealne dopasowanie do limitu 50.00.
 - **`3_medium.in`** – średni zbiór (25 elementów, ponad $3{,}3 \times 10^7$ możliwych podzbiorów) z wagami podanymi z dokładnością do części setnych.
