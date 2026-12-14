@@ -1,5 +1,7 @@
 # Sprawozdanie: Strategia ewolucyjna $(1 + 1)$ dla problemu przydziału zadań do procesorów (Job Scheduling)
 
+> **Repozytorium projektu:** Kod źródłowy oraz zestawy danych testowych znajdują się w repozytorium [https://github.com/szjaniak1/psi](https://github.com/szjaniak1/psi) (katalog [`prob2/`](https://github.com/szjaniak1/psi/tree/main/prob2)).
+
 ## 1. Cel ćwiczenia
 Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu ewolucyjnego opartego na **strategii ewolucyjnej $(1 + 1)$** (ang. *(1+1) Evolutionary Algorithm / Strategy*) zastosowanego do problemu optymalizacji kombinatorycznej – minimalizacji łącznego czasu wykonania $n$ niezależnych zadań przydzielonych do $m$ równoległych procesorów o różnych współczynnikach wydajności.
 

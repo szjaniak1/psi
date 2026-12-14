@@ -1,5 +1,7 @@
 # Sprawozdanie: Strategia ewolucyjna (1 + 1) dla problemu podzbioru o zadanej sumie wag (Subset Sum / 0-1 Knapsack)
 
+> **Repozytorium projektu:** Kod źródłowy oraz zestawy danych testowych znajdują się w repozytorium [https://github.com/szjaniak1/psi](https://github.com/szjaniak1/psi) (katalog [`prob1/`](https://github.com/szjaniak1/psi/tree/main/prob1)).
+
 ## 1. Cel ćwiczenia
 Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu ewolucyjnego opartego na **strategii ewolucyjnej $(1 + 1)$** (ang. *(1+1) Evolutionary Algorithm / Strategy*) zastosowanego do problemu optymalizacji kombinatorycznej – wyboru podzbioru elementów o sumarycznej wadze jak najbliższej zadanej pojemności maksymalnej $W_{\max}$ (wariant problemu plecakowego / problemu sumy podzbioru – *Subset Sum Problem*).
 

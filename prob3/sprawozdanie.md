@@ -1,5 +1,7 @@
 # Sprawozdanie: Strategia ewolucyjna $(1 + 1)$ dla problemu otwartego komiwojażera (Open TSP / Najkrótsza ścieżka Hamiltona)
 
+> **Repozytorium projektu:** Kod źródłowy oraz zestawy danych testowych znajdują się w repozytorium [https://github.com/szjaniak1/psi](https://github.com/szjaniak1/psi) (katalog [`prob3/`](https://github.com/szjaniak1/psi/tree/main/prob3)).
+
 ## 1. Cel ćwiczenia
 Celem ćwiczenia była implementacja oraz analiza działania prostego algorytmu ewolucyjnego opartego na **strategii ewolucyjnej $(1 + 1)$** (ang. *(1+1) Evolutionary Algorithm / Strategy*) zastosowanego do problemu optymalizacji kombinatorycznej – wyznaczenia najkrótszej otwartej ścieżki odwiedzającej każde z $n$ miast dokładnie raz (wariant problemu komiwojażera bez krawędzi powrotnej, ang. *Open Traveling Salesperson Problem / Shortest Hamiltonian Path*).
 
